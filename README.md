@@ -1,6 +1,6 @@
-# Problem-Set-4-Econ_3916_PS4
+# The Model That Fit Too Well
 
-The Model That Fit Too Well
+
 
 ECON 3916 Applied Data Analytics, Problem Set 4
 
